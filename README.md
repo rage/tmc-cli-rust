@@ -5,9 +5,9 @@
 ![Windows](https://github.com/rage/tmc-cli-rust/workflows/Windows/badge.svg)
 ![macOS](https://github.com/rage/tmc-cli-rust/workflows/macOS/badge.svg)
 
-Command line interface for TMC, written in Rust. 
+Command line interface for TMC, written in Rust.
 
-The old Java CLI can be found at [testmycode/tmc-cli](https://github.com/testmycode/tmc-cli) 
+The old Java CLI can be found at [testmycode/tmc-cli](https://github.com/testmycode/tmc-cli)
 
 ## Table of Contents
 
@@ -25,36 +25,49 @@ Published *Builds* will be located to the [https://download.mooc.fi](https://dow
 
 ### Using Flatpak
 
-        flatpak install flathub fi.mooc.tmc.tmc-cli-rust
+```bash
+flatpak install flathub fi.mooc.tmc.tmc-cli-rust
+```
 
 Create alias after installation for ease of use with:
 
-        echo "alias tmc=\"flatpak run fi.mooc.tmc.tmc-cli-rust\"" >> ~/.bashrc
+```bash
+echo "alias tmc=\"flatpak run fi.mooc.tmc.tmc-cli-rust\"" >> ~/.bashrc
+```
 
 After restarting the terminal, this should work:
 
-        tmc --help
-
+```bash
+tmc --help
+```
 
 ### Using the install script (Linux/OS X)
 
-```cd``` into the directory where you want to download tmc-cli-rust and run the following command:
+`cd` into the directory where you want to download tmc-cli-rust and run the following command:
 
 64 bit Linux:
 
-        curl -0 https://raw.githubusercontent.com/rage/tmc-cli-rust/main/scripts/install.sh | bash -s x86_64 linux
-        
+```bash
+curl -0 https://raw.githubusercontent.com/rage/tmc-cli-rust/main/scripts/install.sh | bash -s x86_64 linux
+```
+
 32 bit Linux:
-    
-        curl -0 https://raw.githubusercontent.com/rage/tmc-cli-rust/main/scripts/install.sh | bash -s i686 linux
+
+```bash
+curl -0 https://raw.githubusercontent.com/rage/tmc-cli-rust/main/scripts/install.sh | bash -s i686 linux
+```
 
 64 bit MacOS:
 
-        curl -0 https://raw.githubusercontent.com/rage/tmc-cli-rust/main/scripts/install.sh | bash -s x86_64 mac
-        
+```bash
+curl -0 https://raw.githubusercontent.com/rage/tmc-cli-rust/main/scripts/install.sh | bash -s x86_64 mac
+```
+
 32 bit MacOS:
-    
-        curl -0 https://raw.githubusercontent.com/rage/tmc-cli-rust/main/scripts/install.sh | bash -s i686 mac
+
+```bash
+curl -0 https://raw.githubusercontent.com/rage/tmc-cli-rust/main/scripts/install.sh | bash -s i686 mac
+```
 
 ### Using the Windows installer
 
@@ -62,29 +75,35 @@ The Windows installer can be found in the [releases](https://github.com/rage/tmc
 
 ### Manual installation, additional steps
 
-If using the installers is not an option for you, you can build the source code by yourself, or download the [latest published build](https://github.com/rage/tmc-cli-rust/#published-builds). 
+If using the installers is not an option for you, you can build the source code by yourself, or download the [latest published build](https://github.com/rage/tmc-cli-rust/#published-builds).
 
-#### For Linux: 
+#### For Linux:
 
 After downloading the executable, navigate to the directory it's located in and make it an executable with the command
 
-        chmod u+x ./<executable name>
+```bash
+chmod u+x ./<executable name>
+```
 
 To use the software from any directory, you can add it to your environmental variables with the following command (substituting <directory> for the location where the executable resides at and <executable name> for the executable name.)
 
-        echo "alias tmc='<directory>/<executable name>'" >> "$HOME/.bashrc"
+```bash
+echo "alias tmc='<directory>/<executable name>'" >> "$HOME/.bashrc"
+```
 
 #### For macOS
 
 The instructions for Linux **should** work on macOS as well. This has not been tested yet, though, so your mileage may vary.
 
-#### For Windows: 
+#### For Windows:
 
-After downloading the executable you can start using it from the command line by navigating to the directory it resides at. 
+After downloading the executable you can start using it from the command line by navigating to the directory it resides at.
 
 To be able to use it from any directory, you can add it to your environmental variables with the following command. (substituting <directory> for the directory where the executable resides at)
 
-        set PATH=%PATH%;<directory>
+```bash
+set PATH=%PATH%;<directory>
+```
 
 #### Tab-completion from commandline
 
@@ -94,7 +113,9 @@ Make sure to have the appropriate software configuration for completions to work
 
 ## Commands
 
-        tmc [FLAGS] [SUBCOMMAND]
+```bash
+tmc [FLAGS] [SUBCOMMAND]
+```
 
 ### Flags
 
@@ -131,7 +152,7 @@ You can log in using `tmc login`. This saves your TMC login information to a con
 ```
 ~ $ tmc login
 Email / username: username
-Password: 
+Password:
 Logged in successfully!
 ```
 
@@ -155,7 +176,7 @@ Select your course:                  Press keys
    Aikatauluton Ohjelmoinnin MOOC, Oh
    Aikatauluton Ohjelmoinnin MOOC, Oh
    Cyber Security Base Advanced Topic
-   Java Programming I                
+   Java Programming I
    Java Programming II
    Ohjelmoinnin MOOC 2021
    Securing Software 2020
@@ -211,7 +232,7 @@ When you have already selected your organization, simply run `tmc download` and 
 
 *Or*
 
-Navigate to a suitable directory in which you wish to download your exercises. Then, run `tmc download -d` to download to the current directory after course is selected with interactive menu. 
+Navigate to a suitable directory in which you wish to download your exercises. Then, run `tmc download -d` to download to the current directory after course is selected with interactive menu.
 
 *Or*
 
@@ -344,7 +365,8 @@ If some updates have done to the exercises by your organization, you can downloa
 https://drive.google.com/drive/folders/1SpDOYh5NAp5xwluWRrK-B3j-_ZcEHIr0
 
 ### Product & Sprint backlogs
-https://docs.google.com/spreadsheets/d/1KxWFXeK85lhkcf2Z5QLoIwfEJHsCtVBftUomchilN9Q/edit#gid=0 
+
+https://docs.google.com/spreadsheets/d/1KxWFXeK85lhkcf2Z5QLoIwfEJHsCtVBftUomchilN9Q/edit#gid=0
 
 ### Work time monitoring
 https://docs.google.com/spreadsheets/d/1KxWFXeK85lhkcf2Z5QLoIwfEJHsCtVBftUomchilN9Q/edit#gid=1477657539
